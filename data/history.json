@@ -9,7 +9,157 @@
     40.435616,
     45.023999
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2014_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2014_sd_rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.241800",
+      "0.343700"
+     ],
+     [
+      "2000 MENTAL HEALTH & RETARDATION",
+      "1.678100",
+      "2.000000"
+     ],
+     [
+      "2004 MENTAL HEALTH & RETARDATION",
+      "0.990900",
+      "1.000000"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "2.000000",
+      "2.000000"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.300000",
+      "1.300000"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.486400",
+      "5.940400"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.401000",
+      "1.855100"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.981000",
+      "3.805300"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.229900",
+      "4.005200"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "3.158900",
+      "3.911800"
+     ],
+     [
+      "1994 BOND ($44,400,000)",
+      "2.500000",
+      "2.500000"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.511400",
+      "1.826100"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.876900",
+      "4.890000"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.500000",
+      "6.500000"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.500000",
+      "2.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "41730": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "ROAD AND BRIDGE",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2000 POLICE",
+      "4.634400",
+      "4.663400"
+     ],
+     [
+      "2009 FIRE DISTRICT #2",
+      "5.000000",
+      "5.000000"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.750000",
+      "0.750000"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.500000",
+      "0.500000"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates14.xlsx"
   },
   "2015": {
    "rates": [
@@ -20,7 +170,162 @@
     39.164778,
     43.849553
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2015_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2015_sd_rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.241605",
+      "0.342866"
+     ],
+     [
+      "2000 MENTAL HEALTH & RETARDATION",
+      "1.676606",
+      "1.994858"
+     ],
+     [
+      "2004 MENTAL HEALTH & RETARDATION",
+      "0.989981",
+      "0.997429"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.999100",
+      "0.997429"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.998200",
+      "1.994858"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.298830",
+      "1.296657"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.492478",
+      "5.975373"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.402932",
+      "1.866017"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.984991",
+      "3.827724"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.234287",
+      "4.028742"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "3.163199",
+      "3.934816"
+     ],
+     [
+      "1994 BOND ($44,400,000)",
+      "1.700000",
+      "1.700000"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.513464",
+      "1.836881"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.883427",
+      "4.890000"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.500000",
+      "6.500000"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.000000",
+      "2.000000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "41730": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "ROAD AND BRIDGE",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2000 POLICE",
+      "4.632461",
+      "4.664793"
+     ],
+     [
+      "2015 SAFETY SERVICES",
+      "3.898377",
+      "3.900000"
+     ],
+     [
+      "2009 FIRE DISTRICT #2",
+      "4.997905",
+      "5.000000"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.750000",
+      "0.750000"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.499550",
+      "0.498714"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates15.xlsx"
   },
   "2016": {
    "rates": [
@@ -31,7 +336,167 @@
     38.980406,
     43.858602
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2016_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2016_sd_rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.241099",
+      "0.346310"
+     ],
+     [
+      "2000 MENTAL HEALTH & RETARDATION",
+      "1.673096",
+      "2.000000"
+     ],
+     [
+      "2004 MENTAL HEALTH & RETARDATION",
+      "0.987908",
+      "1.000000"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.997008",
+      "1.000000"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.994016",
+      "2.000000"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.296110",
+      "1.300000"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.495718",
+      "6.033556"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.403944",
+      "1.884187"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.987145",
+      "3.864996"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.236619",
+      "4.067969"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "3.165477",
+      "3.973129"
+     ],
+     [
+      "1994 BOND ($44,400,000)",
+      "1.600000",
+      "1.600000"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.514555",
+      "1.854765"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.886948",
+      "4.890000"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.500000",
+      "6.500000"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "1.900000",
+      "1.900000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "41730": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "ROAD AND BRIDGE",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2000 POLICE",
+      "4.631500",
+      "4.601008"
+     ],
+     [
+      "2015 SAFETY SERVICES",
+      "3.897570",
+      "3.846671"
+     ],
+     [
+      "2009 FIRE DISTRICT #2",
+      "4.996865",
+      "4.925130"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.750000",
+      "0.750000"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.498504",
+      "0.500000"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.199581",
+      "0.200000"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates16.xlsx"
   },
   "2017": {
    "rates": [
@@ -42,7 +507,167 @@
     37.1009,
     43.2176
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2017_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2017_sd_rates.xlsx",
+   "levies": {
+    "21720": [
+     [
+      "1994 BOND ($44,400,000)",
+      "1.600000",
+      "1.600000"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "1.900000",
+      "1.900000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.201233",
+      "5.918323"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.311981",
+      "1.848201"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.791472",
+      "3.791178"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.024603",
+      "3.990280"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.958117",
+      "3.897251"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.415341",
+      "1.819341"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.566819",
+      "4.796605"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.074204",
+      "6.375856"
+     ],
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.467246",
+      "0.490450"
+     ]
+    ],
+    "10090": [
+     [
+      "2008 CHILDREN SERVICES",
+      "1.856164",
+      "1.936250"
+     ],
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.224432",
+      "0.335272"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.928082",
+      "0.968125"
+     ],
+     [
+      "2000 MENTAL HEALTH & RETARDATION",
+      "1.557430",
+      "1.936250"
+     ],
+     [
+      "2004 MENTAL HEALTH & RETARDATION",
+      "0.919611",
+      "0.968125"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.206506",
+      "1.258562"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "41730": [
+     [
+      "2009 FIRE DISTRICT #2",
+      "4.621105",
+      "4.713255"
+     ],
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "2000 POLICE",
+      "4.285258",
+      "4.417459"
+     ],
+     [
+      "ROAD AND BRIDGE",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2015 SAFETY SERVICES",
+      "3.606197",
+      "3.693214"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.706383",
+      "0.727991"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.464041",
+      "0.484062"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.185783",
+      "0.193625"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates17.xlsx"
   },
   "2018": {
    "rates": [
@@ -53,7 +678,167 @@
     36.603627,
     40.870263
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2018_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2018_sd_rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.224158",
+      "0.319751"
+     ],
+     [
+      "2000 MENTAL HEALTH & RETARDATION",
+      "1.555530",
+      "1.846614"
+     ],
+     [
+      "2004 MENTAL HEALTH & RETARDATION",
+      "0.918490",
+      "0.923307"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.926950",
+      "0.923307"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.853900",
+      "1.846614"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.205035",
+      "1.200299"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.201651",
+      "5.586315"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.312111",
+      "1.744520"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.791744",
+      "3.578495"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.024897",
+      "3.766425"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.958405",
+      "3.678614"
+     ],
+     [
+      "1994 BOND ($44,400,000)",
+      "1.500000",
+      "1.500000"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.415479",
+      "1.717276"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.567260",
+      "4.527514"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.074789",
+      "6.018168"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "1.500000",
+      "1.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.467291",
+      "0.462936"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "41730": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "ROAD AND BRIDGE",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2000 POLICE",
+      "4.282833",
+      "4.330541"
+     ],
+     [
+      "2015 SAFETY SERVICES",
+      "3.604157",
+      "3.620545"
+     ],
+     [
+      "2009 FIRE DISTRICT #2",
+      "4.618480",
+      "4.631990"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.706857",
+      "0.708201"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.463475",
+      "0.461653"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.185557",
+      "0.184661"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates18.xlsx"
   },
   "2019": {
    "rates": [
@@ -64,7 +849,167 @@
     37.601125,
     42.555426
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2019_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2019_sd_rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.223700",
+      "0.320453"
+     ],
+     [
+      "2000 DEVELOPMENTAL DISABILITIES",
+      "1.552348",
+      "1.850670"
+     ],
+     [
+      "2004 DEVELOPMENTAL DISABILITIES",
+      "0.916611",
+      "0.925335"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.925054",
+      "0.925335"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.850108",
+      "1.850670"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.202570",
+      "1.202935"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.201268",
+      "5.709474"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.311992",
+      "1.782981"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.791485",
+      "3.657381"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.024615",
+      "3.849456"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.958127",
+      "3.759710"
+     ],
+     [
+      "1994 BOND ($44,400,000)",
+      "2.000000",
+      "2.000000"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.415345",
+      "1.755132"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.566829",
+      "4.627318"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.074217",
+      "6.150833"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.000000",
+      "2.000000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.467247",
+      "0.473141"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "41730": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "2009 FIRE DISTRICT #2",
+      "4.617870",
+      "4.248805"
+     ],
+     [
+      "ROAD AND BRIDGE",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2000 POLICE",
+      "4.282273",
+      "3.997120"
+     ],
+     [
+      "2015 SAFETY SERVICES",
+      "3.603685",
+      "3.341789"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.706282",
+      "0.715479"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.462527",
+      "0.462667"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.185177",
+      "0.185067"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates19.xlsx"
   },
   "2020": {
    "rates": [
@@ -75,7 +1020,162 @@
     32.078719,
     37.913311
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2020-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2020-sd-rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.194970",
+      "0.290662"
+     ],
+     [
+      "2000 DEVELOPMENTAL DISABILITIES",
+      "1.014733",
+      "1.258963"
+     ],
+     [
+      "2004 DEVELOPMENTAL DISABILITIES",
+      "0.798889",
+      "0.839309"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.806248",
+      "0.839309"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.612496",
+      "1.678618"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.048122",
+      "1.091101"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "3.570960",
+      "5.144718"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.115156",
+      "1.606616"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.372685",
+      "3.295609"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "2.570843",
+      "3.468685"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.514325",
+      "3.387811"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.203004",
+      "1.581520"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "3.881682",
+      "4.169600"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "5.162917",
+      "5.542413"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.500000",
+      "2.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.397147",
+      "0.426339"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "41730": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "2009 FIRE DISTRICT #2",
+      "3.945095",
+      "3.905470"
+     ],
+     [
+      "ROAD AND BRIDGE",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2000 POLICE",
+      "3.658324",
+      "3.679470"
+     ],
+     [
+      "2015 SAFETY SERVICES",
+      "3.078613",
+      "3.076214"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.616825",
+      "0.638502"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.403124",
+      "0.419654"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.161394",
+      "0.167861"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates20.xlsx"
   },
   "2021": {
    "rates": [
@@ -86,7 +1186,157 @@
     32.080982,
     37.894042
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2021-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2021-sd-rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "1985 MENTAL HEALTH",
+      "0.194715",
+      "0.291111"
+     ],
+     [
+      "2000 DEVELOPMENTAL DISABILITIES",
+      "1.013406",
+      "1.260910"
+     ],
+     [
+      "2004 DEVELOPMENTAL DISABILITIES",
+      "0.797844",
+      "0.840607"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.805193",
+      "0.840607"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.610386",
+      "1.681214"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.046750",
+      "1.092789"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "3.571326",
+      "5.141251"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.115270",
+      "1.605534"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.372919",
+      "3.293389"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "2.571096",
+      "3.466353"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.514574",
+      "3.385532"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.203124",
+      "1.580456"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "3.882063",
+      "4.166793"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "5.163424",
+      "5.538682"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.500000",
+      "2.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.397186",
+      "0.426052"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "41730": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "ROAD AND BRIDGE",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2000 POLICE",
+      "3.658713",
+      "3.661840"
+     ],
+     [
+      "2015 SAFETY SERVICES",
+      "3.078936",
+      "3.061476"
+     ],
+     [
+      "2009 FIRE DISTRICT #2",
+      "3.945420",
+      "3.885475"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.616843",
+      "0.636881"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.402596",
+      "0.420303"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.161183",
+      "0.168121"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates21.xlsx"
   },
   "2022": {
    "rates": [
@@ -97,7 +1347,157 @@
     31.434757,
     37.981242
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2022-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2022-sd-rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.191155",
+      "0.290747"
+     ],
+     [
+      "2000 DEVELOPMENTAL DISABILITIES",
+      "1.326508",
+      "1.679112"
+     ],
+     [
+      "2004 DEVELOPMENTAL DISABILITIES",
+      "0.783259",
+      "0.839556"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.790473",
+      "0.839556"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.580946",
+      "1.679112"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.027614",
+      "1.091422"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "3.470064",
+      "5.156929"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.083648",
+      "1.610430"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.305637",
+      "3.303429"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "2.498190",
+      "3.476914"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.443278",
+      "3.395850"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.169009",
+      "1.585273"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "3.771989",
+      "4.179497"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "5.017018",
+      "5.555569"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.500000",
+      "2.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.385924",
+      "0.427351"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "41730": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "ROAD AND BRIDGE",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2000 POLICE",
+      "3.490469",
+      "3.497230"
+     ],
+     [
+      "2015 SAFETY SERVICES",
+      "2.937355",
+      "2.923853"
+     ],
+     [
+      "2009 FIRE DISTRICT #2",
+      "3.763840",
+      "3.700905"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.604944",
+      "0.638553"
+     ]
+    ],
+    "61267": [
+     [
+      "2022 METRO PARKS",
+      "0.698641",
+      "0.695702"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates22.xlsx"
   },
   "2023": {
    "rates": [
@@ -108,7 +1508,157 @@
     24.288696,
     35.555032
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2023-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2023-sd-rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.480000",
+      "1.480000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.137891",
+      "0.261381"
+     ],
+     [
+      "2000 DEVELOPMENTAL DISABILITIES",
+      "0.956882",
+      "1.509516"
+     ],
+     [
+      "2004 DEVELOPMENTAL DISABILITIES",
+      "0.565007",
+      "0.754758"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.570211",
+      "0.754758"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.140422",
+      "1.509516"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "0.741274",
+      "0.981185"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "2.506981",
+      "4.900594"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "0.782892",
+      "1.530380"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "1.665729",
+      "3.139219"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "1.804843",
+      "3.304077"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "1.765172",
+      "3.227043"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "0.844561",
+      "1.506471"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "2.725108",
+      "3.971736"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "3.624595",
+      "5.279404"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "1.500000",
+      "1.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.278815",
+      "0.406108"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "41730": [
+     [
+      "GENERAL FUND",
+      "0.210000",
+      "0.210000"
+     ],
+     [
+      "ROAD AND BRIDGE",
+      "0.750000",
+      "0.750000"
+     ],
+     [
+      "2000 POLICE",
+      "2.572069",
+      "3.572969"
+     ],
+     [
+      "2015 SAFETY SERVICES",
+      "2.164488",
+      "2.987173"
+     ],
+     [
+      "2009 FIRE DISTRICT #2",
+      "2.774845",
+      "3.785560"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.438082",
+      "0.586215"
+     ]
+    ],
+    "61267": [
+     [
+      "2022 METRO PARKS",
+      "0.503967",
+      "0.625433"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates23.xlsx"
   },
   "2024": {
    "rates": [
@@ -268,7 +1818,8 @@
     24.265276,
     35.235166
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2024-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2024-sd-rates.xlsx",
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates24.xlsx"
   },
   "2025": {
    "rates": [
@@ -433,7 +1984,8 @@
     24.239603,
     35.23006
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2025-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2025-sd-rates.xlsx",
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates25.xlsx"
   }
  },
  "A07": {
@@ -446,7 +1998,157 @@
     40.435616,
     45.023999
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2014_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2014_sd_rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.241800",
+      "0.343700"
+     ],
+     [
+      "2000 MENTAL HEALTH & RETARDATION",
+      "1.678100",
+      "2.000000"
+     ],
+     [
+      "2004 MENTAL HEALTH & RETARDATION",
+      "0.990900",
+      "1.000000"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "1.000000",
+      "1.000000"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "2.000000",
+      "2.000000"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.300000",
+      "1.300000"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.486400",
+      "5.940400"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.401000",
+      "1.855100"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.981000",
+      "3.805300"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.229900",
+      "4.005200"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "3.158900",
+      "3.911800"
+     ],
+     [
+      "1994 BOND ($44,400,000)",
+      "2.500000",
+      "2.500000"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.511400",
+      "1.826100"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.876900",
+      "4.890000"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.500000",
+      "6.500000"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.500000",
+      "2.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "52620": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.700000",
+      "0.700000"
+     ],
+     [
+      "POLICE PENSION",
+      "0.300000",
+      "0.300000"
+     ],
+     [
+      "2000 FIRE",
+      "4.075400",
+      "4.474300"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.750000",
+      "0.750000"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.500000",
+      "0.500000"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates14.xlsx"
   },
   "2015": {
    "rates": [
@@ -457,7 +2159,157 @@
     39.164778,
     43.849553
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2015_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2015_sd_rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.241605",
+      "0.342866"
+     ],
+     [
+      "2000 MENTAL HEALTH & RETARDATION",
+      "1.676606",
+      "1.994858"
+     ],
+     [
+      "2004 MENTAL HEALTH & RETARDATION",
+      "0.989981",
+      "0.997429"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.999100",
+      "0.997429"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.998200",
+      "1.994858"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.298830",
+      "1.296657"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.492478",
+      "5.975373"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.402932",
+      "1.866017"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.984991",
+      "3.827724"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.234287",
+      "4.028742"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "3.163199",
+      "3.934816"
+     ],
+     [
+      "1994 BOND ($44,400,000)",
+      "1.700000",
+      "1.700000"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.513464",
+      "1.836881"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.883427",
+      "4.890000"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.500000",
+      "6.500000"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.000000",
+      "2.000000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "52620": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.700000",
+      "0.700000"
+     ],
+     [
+      "POLICE PENSION",
+      "0.300000",
+      "0.300000"
+     ],
+     [
+      "2000 FIRE",
+      "4.085778",
+      "4.501311"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.750000",
+      "0.750000"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.499550",
+      "0.498714"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates15.xlsx"
   },
   "2016": {
    "rates": [
@@ -468,7 +2320,167 @@
     38.980406,
     43.858602
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2016_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2016_sd_rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.241099",
+      "0.346310"
+     ],
+     [
+      "2000 MENTAL HEALTH & RETARDATION",
+      "1.673096",
+      "2.000000"
+     ],
+     [
+      "2004 MENTAL HEALTH & RETARDATION",
+      "0.987908",
+      "1.000000"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.997008",
+      "1.000000"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.994016",
+      "2.000000"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.296110",
+      "1.300000"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.495718",
+      "6.033556"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.403944",
+      "1.884187"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.987145",
+      "3.864996"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.236619",
+      "4.067969"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "3.165477",
+      "3.973129"
+     ],
+     [
+      "1994 BOND ($44,400,000)",
+      "1.600000",
+      "1.600000"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.514555",
+      "1.854765"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.886948",
+      "4.890000"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.500000",
+      "6.500000"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "1.900000",
+      "1.900000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "52620": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.700000",
+      "0.700000"
+     ],
+     [
+      "POLICE PENSION",
+      "0.300000",
+      "0.300000"
+     ],
+     [
+      "2000 FIRE",
+      "4.091321",
+      "4.550341"
+     ],
+     [
+      "2016 FIRE",
+      "2.500000",
+      "2.500000"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.750000",
+      "0.750000"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.498504",
+      "0.500000"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.199581",
+      "0.200000"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates16.xlsx"
   },
   "2017": {
    "rates": [
@@ -479,7 +2491,167 @@
     37.1009,
     43.2176
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2017_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2017_sd_rates.xlsx",
+   "levies": {
+    "21720": [
+     [
+      "1994 BOND ($44,400,000)",
+      "1.600000",
+      "1.600000"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "1.900000",
+      "1.900000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.201233",
+      "5.918323"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.311981",
+      "1.848201"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.791472",
+      "3.791178"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.024603",
+      "3.990280"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.958117",
+      "3.897251"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.415341",
+      "1.819341"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.566819",
+      "4.796605"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.074204",
+      "6.375856"
+     ],
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.467246",
+      "0.490450"
+     ]
+    ],
+    "10090": [
+     [
+      "2008 CHILDREN SERVICES",
+      "1.856164",
+      "1.936250"
+     ],
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.224432",
+      "0.335272"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.928082",
+      "0.968125"
+     ],
+     [
+      "2000 MENTAL HEALTH & RETARDATION",
+      "1.557430",
+      "1.936250"
+     ],
+     [
+      "2004 MENTAL HEALTH & RETARDATION",
+      "0.919611",
+      "0.968125"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.206506",
+      "1.258562"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.706383",
+      "0.727991"
+     ]
+    ],
+    "52620": [
+     [
+      "2000 FIRE",
+      "3.850878",
+      "4.472044"
+     ],
+     [
+      "2016 FIRE",
+      "2.353077",
+      "2.456982"
+     ],
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.700000",
+      "0.700000"
+     ],
+     [
+      "POLICE PENSION",
+      "0.300000",
+      "0.300000"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.464041",
+      "0.484062"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.185783",
+      "0.193625"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates17.xlsx"
   },
   "2018": {
    "rates": [
@@ -490,7 +2662,167 @@
     36.603627,
     40.870263
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2018_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2018_sd_rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.224158",
+      "0.319751"
+     ],
+     [
+      "2000 MENTAL HEALTH & RETARDATION",
+      "1.555530",
+      "1.846614"
+     ],
+     [
+      "2004 MENTAL HEALTH & RETARDATION",
+      "0.918490",
+      "0.923307"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.926950",
+      "0.923307"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.853900",
+      "1.846614"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.205035",
+      "1.200299"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.201651",
+      "5.586315"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.312111",
+      "1.744520"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.791744",
+      "3.578495"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.024897",
+      "3.766425"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.958405",
+      "3.678614"
+     ],
+     [
+      "1994 BOND ($44,400,000)",
+      "1.500000",
+      "1.500000"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.415479",
+      "1.717276"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.567260",
+      "4.527514"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.074789",
+      "6.018168"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "1.500000",
+      "1.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.467291",
+      "0.462936"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "52620": [
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.700000",
+      "0.700000"
+     ],
+     [
+      "POLICE PENSION",
+      "0.300000",
+      "0.300000"
+     ],
+     [
+      "2000 FIRE",
+      "3.853050",
+      "4.207752"
+     ],
+     [
+      "2016 FIRE",
+      "2.354402",
+      "2.311777"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.706857",
+      "0.708201"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.463475",
+      "0.461653"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.185557",
+      "0.184661"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates18.xlsx"
   },
   "2019": {
    "rates": [
@@ -501,7 +2833,172 @@
     37.601125,
     42.555426
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2019_sd_rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2019_sd_rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.223700",
+      "0.320453"
+     ],
+     [
+      "2000 DEVELOPMENTAL DISABILITIES",
+      "1.552348",
+      "1.850670"
+     ],
+     [
+      "2004 DEVELOPMENTAL DISABILITIES",
+      "0.916611",
+      "0.925335"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.925054",
+      "0.925335"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.850108",
+      "1.850670"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.202570",
+      "1.202935"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "4.201268",
+      "5.709474"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.311992",
+      "1.782981"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.791485",
+      "3.657381"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "3.024615",
+      "3.849456"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.958127",
+      "3.759710"
+     ],
+     [
+      "1994 BOND ($44,400,000)",
+      "2.000000",
+      "2.000000"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.415345",
+      "1.755132"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "4.566829",
+      "4.627318"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "6.074217",
+      "6.150833"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.000000",
+      "2.000000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.467247",
+      "0.473141"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "52620": [
+     [
+      "GENERAL FUND",
+      "0.055000",
+      "0.055000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.645000",
+      "0.645000"
+     ],
+     [
+      "POLICE PENSION",
+      "0.300000",
+      "0.300000"
+     ],
+     [
+      "2000 FIRE",
+      "3.852790",
+      "4.324932"
+     ],
+     [
+      "2016 FIRE",
+      "2.354242",
+      "2.376157"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.706282",
+      "0.715479"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.462527",
+      "0.462667"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.185177",
+      "0.185067"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/Rates19.xlsx"
   },
   "2020": {
    "rates": [
@@ -512,7 +3009,167 @@
     32.078719,
     37.913311
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2020-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2020-sd-rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.194970",
+      "0.290662"
+     ],
+     [
+      "2000 DEVELOPMENTAL DISABILITIES",
+      "1.014733",
+      "1.258963"
+     ],
+     [
+      "2004 DEVELOPMENTAL DISABILITIES",
+      "0.798889",
+      "0.839309"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.806248",
+      "0.839309"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.612496",
+      "1.678618"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.048122",
+      "1.091101"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "3.570960",
+      "5.144718"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.115156",
+      "1.606616"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.372685",
+      "3.295609"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "2.570843",
+      "3.468685"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.514325",
+      "3.387811"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.203004",
+      "1.581520"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "3.881682",
+      "4.169600"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "5.162917",
+      "5.542413"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.500000",
+      "2.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.397147",
+      "0.426339"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "52620": [
+     [
+      "GENERAL FUND",
+      "0.055000",
+      "0.055000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.645000",
+      "0.645000"
+     ],
+     [
+      "POLICE PENSION",
+      "0.300000",
+      "0.300000"
+     ],
+     [
+      "2000 FIRE",
+      "3.263021",
+      "3.894481"
+     ],
+     [
+      "2016 FIRE",
+      "1.993865",
+      "2.139665"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.616825",
+      "0.638502"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.403124",
+      "0.419654"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.161394",
+      "0.167861"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates20.xlsx"
   },
   "2021": {
    "rates": [
@@ -523,7 +3180,162 @@
     32.080982,
     37.894042
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2021-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2021-sd-rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "1985 MENTAL HEALTH",
+      "0.194715",
+      "0.291111"
+     ],
+     [
+      "2000 DEVELOPMENTAL DISABILITIES",
+      "1.013406",
+      "1.260910"
+     ],
+     [
+      "2004 DEVELOPMENTAL DISABILITIES",
+      "0.797844",
+      "0.840607"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.805193",
+      "0.840607"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.610386",
+      "1.681214"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.046750",
+      "1.092789"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "3.571326",
+      "5.141251"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.115270",
+      "1.605534"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.372919",
+      "3.293389"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "2.571096",
+      "3.466353"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.514574",
+      "3.385532"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.203124",
+      "1.580456"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "3.882063",
+      "4.166793"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "5.163424",
+      "5.538682"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.500000",
+      "2.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.397186",
+      "0.426052"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "52620": [
+     [
+      "GENERAL FUND",
+      "0.055000",
+      "0.055000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.645000",
+      "0.645000"
+     ],
+     [
+      "POLICE PENSION",
+      "0.300000",
+      "0.300000"
+     ],
+     [
+      "2000 FIRE",
+      "3.263374",
+      "3.894547"
+     ],
+     [
+      "2016 FIRE",
+      "1.994082",
+      "2.139700"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.616843",
+      "0.636881"
+     ]
+    ],
+    "61267": [
+     [
+      "2010 METRO PARKS",
+      "0.402596",
+      "0.420303"
+     ],
+     [
+      "2016 METRO PARKS",
+      "0.161183",
+      "0.168121"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates21.xlsx"
   },
   "2022": {
    "rates": [
@@ -534,7 +3346,157 @@
     31.434757,
     37.981242
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2022-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2022-sd-rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.920000",
+      "1.920000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.191155",
+      "0.290747"
+     ],
+     [
+      "2000 DEVELOPMENTAL DISABILITIES",
+      "1.326508",
+      "1.679112"
+     ],
+     [
+      "2004 DEVELOPMENTAL DISABILITIES",
+      "0.783259",
+      "0.839556"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.790473",
+      "0.839556"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.580946",
+      "1.679112"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "1.027614",
+      "1.091422"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "3.470064",
+      "5.156929"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "1.083648",
+      "1.610430"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "2.305637",
+      "3.303429"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "2.498190",
+      "3.476914"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "2.443278",
+      "3.395850"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "1.169009",
+      "1.585273"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "3.771989",
+      "4.179497"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "5.017018",
+      "5.555569"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "2.500000",
+      "2.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.385924",
+      "0.427351"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "52620": [
+     [
+      "GENERAL FUND",
+      "0.055000",
+      "0.055000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.645000",
+      "0.645000"
+     ],
+     [
+      "POLICE PENSION",
+      "0.300000",
+      "0.300000"
+     ],
+     [
+      "2022 FIRE",
+      "9.242359",
+      "9.250000"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.604944",
+      "0.638553"
+     ]
+    ],
+    "61267": [
+     [
+      "2022 METRO PARKS",
+      "0.698641",
+      "0.695702"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates22.xlsx"
   },
   "2023": {
    "rates": [
@@ -545,7 +3507,157 @@
     24.288696,
     35.555032
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2023-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2023-sd-rates.xlsx",
+   "levies": {
+    "10090": [
+     [
+      "GENERAL FUND",
+      "1.480000",
+      "1.480000"
+     ],
+     [
+      "1985 MENTAL HEALTH",
+      "0.137891",
+      "0.261381"
+     ],
+     [
+      "2000 DEVELOPMENTAL DISABILITIES",
+      "0.956882",
+      "1.509516"
+     ],
+     [
+      "2004 DEVELOPMENTAL DISABILITIES",
+      "0.565007",
+      "0.754758"
+     ],
+     [
+      "2006 MENTAL HEALTH",
+      "0.570211",
+      "0.754758"
+     ],
+     [
+      "2008 CHILDREN SERVICES",
+      "1.140422",
+      "1.509516"
+     ],
+     [
+      "2010 SENIOR CITIZENS",
+      "0.741274",
+      "0.981185"
+     ]
+    ],
+    "21720": [
+     [
+      "GENERAL FUND",
+      "6.790000",
+      "6.790000"
+     ],
+     [
+      "1976 CURRENT EXPENSE",
+      "2.506981",
+      "4.900594"
+     ],
+     [
+      "1978 CURRENT EXPENSE",
+      "0.782892",
+      "1.530380"
+     ],
+     [
+      "1984 CURRENT EXPENSE",
+      "1.665729",
+      "3.139219"
+     ],
+     [
+      "1989 CURRENT EXPENSE",
+      "1.804843",
+      "3.304077"
+     ],
+     [
+      "1992 CURRENT EXPENSE",
+      "1.765172",
+      "3.227043"
+     ],
+     [
+      "1997 CURRENT EXPENSE",
+      "0.844561",
+      "1.506471"
+     ],
+     [
+      "2004 CURRENT EXPENSE",
+      "2.725108",
+      "3.971736"
+     ],
+     [
+      "2011 CURRENT EXPENSE",
+      "3.624595",
+      "5.279404"
+     ],
+     [
+      "2014 BOND ($61,358,814)",
+      "1.500000",
+      "1.500000"
+     ],
+     [
+      "2014 PERMANENT IMPROVEMENT",
+      "0.278815",
+      "0.406108"
+     ]
+    ],
+    "30060": [
+     [
+      "1976 CURRENT EXPENSE",
+      "1.430000",
+      "1.430000"
+     ],
+     [
+      "1977 CURRENT EXPENSE",
+      "0.500000",
+      "0.500000"
+     ]
+    ],
+    "52620": [
+     [
+      "GENERAL FUND",
+      "0.055000",
+      "0.055000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.290000",
+      "0.290000"
+     ],
+     [
+      "GENERAL FUND",
+      "0.645000",
+      "0.645000"
+     ],
+     [
+      "POLICE PENSION",
+      "0.300000",
+      "0.300000"
+     ],
+     [
+      "2022 FIRE",
+      "6.581310",
+      "8.748039"
+     ]
+    ],
+    "61238": [
+     [
+      "2010 CURRENT EXPENSE",
+      "0.438082",
+      "0.586215"
+     ]
+    ],
+    "61267": [
+     [
+      "2022 METRO PARKS",
+      "0.503967",
+      "0.625433"
+     ]
+    ]
+   },
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates23.xlsx"
   },
   "2024": {
    "rates": [
@@ -705,7 +3817,8 @@
     24.265276,
     35.235166
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2024-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2024-sd-rates.xlsx",
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates24.xlsx"
   },
   "2025": {
    "rates": [
@@ -870,7 +3983,8 @@
     24.239603,
     35.23006
    ],
-   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2025-sd-rates.xlsx"
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2025-sd-rates.xlsx",
+   "levySource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/rates25.xlsx"
   }
  }
 }

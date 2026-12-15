@@ -24,26 +24,10 @@ function render(d,pin,rates){
   if(!h[y]?.assessed)continue
   if(item.levies){
    parts[y]=amounts(item,h[y].assessed,k)
-   annual[y]=sum(Object.values(parts[y]).flat().map(x=>x[1]))
+   annual[y]=y>=2024?sum(Object.values(parts[y]).flat().map(x=>x[1])):Math.round(h[y].assessed*item.rates[k]/10)/100
   }else annual[y]=Math.round(h[y].assessed*item.rates[k]/10)/100
  }
  const valid=parts[2025]&&Math.abs(annual[2025]-total)<.06&&Math.abs(sum(parts[2025][21720].map(x=>x[1]))-school.amount)<.01
- const prior=valid?parts[2024]:null
- const card=(name,v,prev)=>'<section>'+name+'<b>'+money(v)+'</b><em>'+change(v,prev)+'</em></section>'
- let html='<h2>2026 taxes · before credits</h2><p>Based on 2025 values. '+(prior?'Changes compare with estimated 2025 taxes. ':'')+'The amount due after credits and special assessments can differ.</p>'
- html+='<article>'+card('All property taxes',total,prior?annual[2024]:null)+card('Fairfield City Schools · '+(100*school.amount/total).toFixed(2)+'%',+school.amount,prior?sum(prior[21720].map(x=>x[1])):null)+'</article>'
- const identify=s=>/JVSD/i.test(s)?30060:/CSD/i.test(s)?21720:/Twp/i.test(s)?41730:/Fairfield City/i.test(s)?52620:/Library/i.test(s)?61238:/Parks/i.test(s)?61267:/^Butler County$/i.test(s)?10090:0
- html+='<section><h2>Who receives the money?</h2>'+table(prior?['Recipient','2025 est.','2026','Change']:['Recipient','2026'],rows.sort((a,b)=>b.amount-a.amount).map(r=>{
-  const id=identify(r.authority),v=+r.amount,p=prior?.[id]?sum(prior[id].map(x=>x[1])):null
-  const title=(names[id]||'Other')+'<i style="width:'+100*v/total+'%"></i>'
-  return prior?[title,p==null?'?':money(p),money(v),change(v,p).split(' ')[0]]:[title,money(v)]
- }))+'</section>'
- if(valid)for(const id of [41730,52620,21720,10090,30060,61238,61267]){
-  if(!parts[2025][id])continue
-  const group=arr=>{let a={};for(const [name,v] of arr)a[name]=(a[name]||0)+v;return a}
-  const a=group(parts[2025][id]),b=group(prior?.[id]||[])
-  html+='<details><summary>'+names[id]+' levy details</summary>'+table(['Purpose / levy year','2025 est.','2026 est.'],Array.from(new Set([...Object.keys(a),...Object.keys(b)])).map(n=>[n,b[n]==null?'–':money(b[n]),a[n]==null?'–':money(a[n])]))+'</details>'
- }
  const appraisal=h[2026]&&h[2025] ? `
  <section class="appraisal">
   <h2>2026 reappraisal · payable in 2027</h2>
@@ -51,40 +35,86 @@ function render(d,pin,rates){
   <div>Appraised value changed from <strong>${money(h[2025].market)}</strong> to <strong>${money(h[2026].market)}</strong>.</div>
   <p>The change in value alone cannot tell you your next tax bill.</p>
  </section>` : ''
+ const identify=s=>/JVSD/i.test(s)?30060:/CSD/i.test(s)?21720:/Twp/i.test(s)?41730:/Fairfield City/i.test(s)?52620:/Library/i.test(s)?61238:/Parks/i.test(s)?61267:/^Butler County$/i.test(s)?10090:0
+ const actual=Object.fromEntries(rows.map(r=>[identify(r.authority),+r.amount]))
  annual[2025]=total
- const years=valid?Object.keys(annual).reverse():['2025']
- html=appraisal+'<section><label for="pay"><strong>Property tax payment year</strong> </label><select id="pay">'+years.map(y=>'<option value="'+y+'">'+(+y+1)+'</option>').join('')+'</select><div id="past"></div></section><div id="current">'+html+'</div>'
- const shares={2025:+school.amount}
+ const years=valid?Object.keys(annual).reverse().map(Number):[2025]
+ const shares={},byYear={}
+ for(const y of years){
+  const split=parts[y]
+  byYear[y]=y===2025?actual:split?Object.fromEntries(Object.entries(split).map(([id,a])=>[id,sum(a.map(x=>x[1]))])):{21720:Math.round(h[y].assessed*Math.round(rates[y].schoolRates[k]*1e6)/1e7)/100}
+  if(y<2024)byYear[y][21720]=Math.round(h[y].assessed*Math.round(rates[y].schoolRates[k]*1e6)/1e7)/100
+  shares[y]=byYear[y][21720]
+ }
+ const options=years.map(y=>'<option value="'+y+'">'+(y+1)+'</option>').join('')
+ let html=appraisal+'<section id="comparison"><h2>Compare property taxes</h2><div class="pickers">'+
+ (years.length>1?'<label>From <select id="from">'+options+'</select></label>':'')+
+ '<label>'+(years.length>1?'To':'Payment year')+' <select id="pay">'+options+'</select></label></div>'+
+ '<div id="changeReport" aria-live="polite"></div></section>'
  if(valid){
-  for(const key of years){
-   const y=Number(key)
-   if(y===2025)continue
-   // DTE 515 supports levy-by-levy rounding. State totals are effective mills.
-   shares[y]=parts[y]?sum(parts[y][21720].map(x=>x[1])):
-    Math.round(h[y].assessed*Math.round(rates[y].schoolRates[k]*1e6)/1e7)/100
-  }
-  html+='<section id="history"><h2>Year-by-year property taxes</h2><p>School tax is included in the gross total. Both are before credits. Years before 2026 are estimates using the prior year’s assessment and assuming the same property class and district.</p>'+
+  html+='<section id="history"><h2>Year-by-year property taxes</h2><p>Fairfield City Schools tax is included in the gross total. Both are before credits. Years before 2026 are estimates using the prior year’s assessment and assuming the same property class and district.</p>'+
    table(['Pay year','Gross tax','School tax','School change'],years.map(y=>[+y+1,money(annual[y]),money(shares[y]),change(shares[y],shares[y-1])]))+
    '<details><summary>Assessments and total tax changes</summary>'+table(['Pay year','Assessed','Gross tax','Change'],years.map(y=>[+y+1,money(h[y].assessed),money(annual[y]),change(annual[y],annual[y-1])]))+'</details></section>'
  }
  else html+='<p>Only the current county distribution could be verified for this parcel.</p>'
  if(Object.keys(h).length)html+='<details><summary>Appraised value history</summary>'+table(['Tax year','Market value','Change'],Object.keys(h).reverse().map(y=>[y,money(h[y].market),change(h[y].market,h[y-1]?.market)]))+'</details>'
  $('report').innerHTML=html+'<p><a href="https://propertysearch.bcohio.gov/datalets/datalet.aspx?mode=rate_distribution&UseSearch=no&pin='+pin+'&jur=000">Review county distribution</a></p>'
+ const cents=n=>Math.round(n*100)/100||0
  function updateYear(){
-  const y=Number($('pay').value), pay=y+1
-  $('current').hidden=y!==2025
-  $('past').innerHTML=''
-  if(y!==2025){
-   let view='<p>Estimated '+pay+' taxes before credits using the '+y+' assessment of '+money(h[y].assessed)+'.</p><article>'+card('All property taxes',annual[y],annual[y-1])+card('Fairfield City Schools · '+(100*shares[y]/annual[y]).toFixed(2)+'%',shares[y],shares[y-1])+'</article>'
-   if(parts[y]){
-    const list=Object.entries(parts[y]).map(([id,items])=>[names[id],sum(items.map(x=>x[1]))]).sort((a,b)=>b[1]-a[1])
-    view+='<h2>Estimated distribution</h2>'+table(['Recipient','Amount','Share'],list.map(([name,v])=>[name,money(v),(100*v/annual[y]).toFixed(2)+'%']))
-   }else{
-    view+='<p>All other recipients combined · '+money(annual[y]-shares[y])+'</p><p>School estimate uses '+rates[y].schoolRates[k]+' mills per $1,000 of assessed value. Individual levy rounding may differ by cents. <a href="'+rates[y].schoolSource+'">Ohio school rates for '+y+' (Excel)</a> · Fairfield CSD 21720</p>'
+  const y=Number($('pay').value),pay=y+1
+  const a=$('from')?Number($('from').value):y
+  const both=a!==y
+  const header=title=>both?[title,a+1,pay,'Change']:[title,pay]
+  const line=(name,x,z)=>both?[name,money(x),money(z),'<span class="'+(cents(z-x)>0?'up':cents(z-x)<0?'down':'')+'">'+change(cents(z),cents(x)).split(' ')[0]+'</span>']:[name,money(z)]
+  const other=t=>cents(annual[t]-shares[t])
+  const card=(label,v,p)=>'<div>'+label+'<b>'+money(v)+'</b>'+(both?'<em>'+change(cents(v),cents(p))+'</em>':'')+'</div>'
+  let view='<p>Payment years · gross taxes before credits and special assessments. 2026 uses the county distribution. Earlier amounts are estimates.</p>'+
+   '<article>'+card(pay+' total',annual[y],annual[a])+card('Fairfield City Schools · '+(100*shares[y]/annual[y]).toFixed(2)+'%',shares[y],shares[a])+'</article>'
+  const full=parts[y]&&parts[a]&&valid
+  const ids=Object.keys(byYear[y]).sort((i,j)=>byYear[y][j]-byYear[y][i])
+  const split=full?ids.filter(i=>i!=='21720').map(i=>line(names[i],byYear[a][i],byYear[y][i])):[]
+  if(full){
+   const residual=t=>cents(annual[t]-sum(Object.values(byYear[t])))
+   if(residual(a)||residual(y))split.push(line('Rounding',residual(a),residual(y)))
+   if(both){
+    const differences=ids.map(id=>[id,cents(byYear[y][id]-byYear[a][id])]).sort((x,z)=>Math.abs(z[1])-Math.abs(x[1]))
+    const scale=Math.max(1,...differences.map(x=>Math.abs(x[1])))
+    view+='<h2>What changed?</h2><div class="bars">'+differences.map(([id,v])=>
+     '<div><span>'+names[id]+'</span><div class="track"><i class="'+(v<0?'minus':'plus')+'" style="width:'+Math.abs(v)*50/scale+'%"></i></div><strong class="'+(v<0?'down':v>0?'up':'')+'">'+(v>0?'+':'')+money(v)+'</strong></div>'
+    ).join('')+'</div>'
    }
-   $('past').innerHTML=view
   }
+  view+='<h2>Where the money goes</h2>'+table(header('Recipient'),[line('Fairfield City Schools',shares[a],shares[y]),...split,line('<strong>All except FCSD</strong>',other(a),other(y)),line('<strong>Total tax</strong>',annual[a],annual[y])])
+  if(both)view+='<p class="summary">From '+(a+1)+' to '+pay+', Fairfield City Schools '+direction(shares[y]-shares[a])+' and all other recipients together '+direction(other(y)-other(a))+'.</p>'
+  if(!full&&valid)view+='<p>Only the school allocation is available for one or both years.</p>'
+  if(full){
+   view+='<h2>Levy details</h2><p>Estimated before credits. Same-year levies with the same name are grouped. A change in name or levy year can appear as two separate rows.</p>'
+   for(const id of ids){
+    const group=(list,purpose=false)=>{const g={};for(const [label,v] of list){
+      const n=purpose?label.replace(/^\d{4} /,'').replace(/BOND .*/,'BOND'):label
+      g[n]=(g[n]||0)+v
+    }return g}
+    const start=group(parts[a][id]),end=group(parts[y][id])
+    const labels=[...new Set([...Object.keys(start),...Object.keys(end)])]
+    const x=group(parts[a][id],true),z=group(parts[y][id],true)
+    const purposes=[...new Set([...Object.keys(x),...Object.keys(z)])]
+    const purposeTable=table(header('Purpose'),purposes.map(n=>line(n,x[n]||0,z[n]||0)))
+    const delta=cents(byYear[y][id]-byYear[a][id])
+    const badge=both?(delta>0?'+':'')+money(delta):money(byYear[y][id])
+    view+='<details><summary>'+names[id]+'<span>'+badge+'</span></summary><p>'+pay+' share of total tax · '+(100*byYear[y][id]/annual[y]).toFixed(2)+'%</p>'+purposeTable+'<details><summary>Individual levy years</summary>'+table(header('Levy'),labels.map(n=>line(n,start[n]||0,end[n]||0)))+'</details></details>'
+   }
+  }
+  if(valid)view+='<details><summary>How these numbers are calculated</summary><p>Each payment year uses the previous year’s assessed value. Estimates assume the same taxing district and property class throughout. Each effective mill costs $1 per $1,000 assessed. Published rates have different precision. Differences between rounded levy estimates and the gross total are shown separately. Levy years identify the levy, not the year paid. A change can reflect both new values and rate changes.</p>'+table(header('Property'),[line('Appraised',h[a].market,h[y].market),line('Assessed',h[a].assessed,h[y].assessed)])+[...new Set([a,y])].map(t=>'<p>Tax year '+t+' · '+rates[t].rates[k]+' total mills · <a href="'+rates[t].schoolSource+'">'+rates[t].schoolRates[k]+' school mills (Excel)</a> · <a href="'+rates[t].levySource+'">All levies (Excel)</a></p>').join('')+'</details>'
+  $('changeReport').innerHTML=view
   if($('fy').onchange){$('fy').value=pay;$('fy').onchange()}
+ }
+ function direction(delta){
+  delta=cents(delta)
+  return delta===0?'stayed the same':(delta>0?'increased':'decreased')+' by <strong>'+money(Math.abs(delta))+'</strong>'
+ }
+ if($('from')){
+  $('from').value=years.includes(2021)?2021:years.at(-1)
+  $('from').onchange=updateYear
  }
  $('pay').onchange=updateYear
  updateYear()
