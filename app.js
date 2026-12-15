@@ -44,10 +44,16 @@ function render(d,pin,rates){
   const a=group(parts[2025][id]),b=group(prior?.[id]||[])
   html+='<details><summary>'+names[id]+' levy details</summary>'+table(['Purpose / levy year','2025 est.','2026 est.'],Array.from(new Set([...Object.keys(a),...Object.keys(b)])).map(n=>[n,b[n]==null?'–':money(b[n]),a[n]==null?'–':money(a[n])]))+'</details>'
  }
- if(h[2026]&&h[2025])html+='<section><h2>2026 reappraisal · payable in 2027</h2>Appraised value changed from '+money(h[2025].market)+' to '+money(h[2026].market)+'. <em>'+change(h[2026].market,h[2025].market)+'</em><p>The change in value alone cannot tell you your next tax bill.</p></section>'
+ const appraisal=h[2026]&&h[2025] ? `
+ <section class="appraisal">
+  <h2>2026 reappraisal · payable in 2027</h2>
+  <b>${change(h[2026].market,h[2025].market)}</b>
+  <div>Appraised value changed from <strong>${money(h[2025].market)}</strong> to <strong>${money(h[2026].market)}</strong>.</div>
+  <p>The change in value alone cannot tell you your next tax bill.</p>
+ </section>` : ''
  annual[2025]=total
  const years=valid?Object.keys(annual).reverse():['2025']
- html='<section><label for="pay"><strong>Property tax payment year</strong> </label><select id="pay">'+years.map(y=>'<option value="'+y+'">'+(+y+1)+'</option>').join('')+'</select><div id="past"></div></section><div id="current">'+html+'</div>'
+ html=appraisal+'<section><label for="pay"><strong>Property tax payment year</strong> </label><select id="pay">'+years.map(y=>'<option value="'+y+'">'+(+y+1)+'</option>').join('')+'</select><div id="past"></div></section><div id="current">'+html+'</div>'
  if(valid)html+='<section><h2>Year-by-year property taxes</h2><p>Payment year uses the prior year’s county assessment. Earlier totals are estimates using the current property class and district. Older schedules combine all recipients.</p>'+table(['Pay year','Assessed','Gross tax','Change'],Object.keys(annual).reverse().map(y=>[+y+1,money(h[y].assessed),money(annual[y]),change(annual[y],annual[y-1])]))+'</section>'
  else html+='<p>Only the current county distribution could be verified for this parcel.</p>'
  if(Object.keys(h).length)html+='<details><summary>Appraised value history</summary>'+table(['Tax year','Market value','Change'],Object.keys(h).reverse().map(y=>[y,money(h[y].market),change(h[y].market,h[y-1]?.market)]))+'</details>'
