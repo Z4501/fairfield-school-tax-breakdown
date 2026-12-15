@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id)
-const data=async name=>(await fetch('./data/'+name+'.json')).json()
+const data=async name=>(await fetch('./data/'+name+'.json',{cache:'no-cache'})).json()
 const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'})
 const sum=a=>a.reduce((x,y)=>x+y,0)
 const change=(v,p)=>p==null?'':(v>p?'+':'')+money(Math.round((v-p)*100)/100)+(p?' ('+((v/p-1)*100).toFixed(1)+'%)':'')
@@ -54,7 +54,19 @@ function render(d,pin,rates){
  annual[2025]=total
  const years=valid?Object.keys(annual).reverse():['2025']
  html=appraisal+'<section><label for="pay"><strong>Property tax payment year</strong> </label><select id="pay">'+years.map(y=>'<option value="'+y+'">'+(+y+1)+'</option>').join('')+'</select><div id="past"></div></section><div id="current">'+html+'</div>'
- if(valid)html+='<section><h2>Year-by-year property taxes</h2><p>Payment year uses the prior year’s county assessment. Earlier totals are estimates using the current property class and district. Older schedules combine all recipients.</p>'+table(['Pay year','Assessed','Gross tax','Change'],Object.keys(annual).reverse().map(y=>[+y+1,money(h[y].assessed),money(annual[y]),change(annual[y],annual[y-1])]))+'</section>'
+ const shares={2025:+school.amount}
+ if(valid){
+  for(const key of years){
+   const y=Number(key)
+   if(y===2025)continue
+   // DTE 515 supports levy-by-levy rounding. State totals are effective mills.
+   shares[y]=parts[y]?sum(parts[y][21720].map(x=>x[1])):
+    Math.round(h[y].assessed*Math.round(rates[y].schoolRates[k]*1e6)/1e7)/100
+  }
+  html+='<section id="history"><h2>Year-by-year property taxes</h2><p>School tax is included in the gross total. Both are before credits. Years before 2026 are estimates using the prior year’s assessment and assuming the same property class and district.</p>'+
+   table(['Pay year','Gross tax','School tax','School change'],years.map(y=>[+y+1,money(annual[y]),money(shares[y]),change(shares[y],shares[y-1])]))+
+   '<details><summary>Assessments and total tax changes</summary>'+table(['Pay year','Assessed','Gross tax','Change'],years.map(y=>[+y+1,money(h[y].assessed),money(annual[y]),change(annual[y],annual[y-1])]))+'</details></section>'
+ }
  else html+='<p>Only the current county distribution could be verified for this parcel.</p>'
  if(Object.keys(h).length)html+='<details><summary>Appraised value history</summary>'+table(['Tax year','Market value','Change'],Object.keys(h).reverse().map(y=>[y,money(h[y].market),change(h[y].market,h[y-1]?.market)]))+'</details>'
  $('report').innerHTML=html+'<p><a href="https://propertysearch.bcohio.gov/datalets/datalet.aspx?mode=rate_distribution&UseSearch=no&pin='+pin+'&jur=000">Review county distribution</a></p>'
@@ -63,11 +75,13 @@ function render(d,pin,rates){
   $('current').hidden=y!==2025
   $('past').innerHTML=''
   if(y!==2025){
-   let view='<p>Estimated '+pay+' taxes before credits using the '+y+' assessment of '+money(h[y].assessed)+'. Changes compare with the previous payment year.</p>'+card('All property taxes',annual[y],annual[y-1])
+   let view='<p>Estimated '+pay+' taxes before credits using the '+y+' assessment of '+money(h[y].assessed)+'.</p><article>'+card('All property taxes',annual[y],annual[y-1])+card('Fairfield City Schools · '+(100*shares[y]/annual[y]).toFixed(2)+'%',shares[y],shares[y-1])+'</article>'
    if(parts[y]){
     const list=Object.entries(parts[y]).map(([id,items])=>[names[id],sum(items.map(x=>x[1]))]).sort((a,b)=>b[1]-a[1])
     view+='<h2>Estimated distribution</h2>'+table(['Recipient','Amount','Share'],list.map(([name,v])=>[name,money(v),(100*v/annual[y]).toFixed(2)+'%']))
-   }else view+='<p>The county schedule combines all recipients for this year. We cannot verify a separate school amount from it.</p>'
+   }else{
+    view+='<p>All other recipients combined · '+money(annual[y]-shares[y])+'</p><p>School estimate uses '+rates[y].schoolRates[k]+' mills per $1,000 of assessed value. Individual levy rounding may differ by cents. <a href="'+rates[y].schoolSource+'">Ohio school rates for '+y+' (Excel)</a> · Fairfield CSD 21720</p>'
+   }
    $('past').innerHTML=view
   }
   if($('fy').onchange){$('fy').value=pay;$('fy').onchange()}

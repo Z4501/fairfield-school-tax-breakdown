@@ -4,61 +4,111 @@
    "rates": [
     "63.670819",
     "68.721198"
-   ]
+   ],
+   "schoolRates": [
+    40.435616,
+    45.023999
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2014_sd_rates.xlsx"
   },
   "2015": {
    "rates": [
     "66.287398",
     "71.427163"
-   ]
+   ],
+   "schoolRates": [
+    39.164778,
+    43.849553
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2015_sd_rates.xlsx"
   },
   "2016": {
    "rates": [
     "66.283665",
     "71.467727"
-   ]
+   ],
+   "schoolRates": [
+    38.980406,
+    43.858602
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2016_sd_rates.xlsx"
   },
   "2017": {
    "rates": [
     "62.802017",
     "69.989686"
-   ]
+   ],
+   "schoolRates": [
+    37.1009,
+    43.2176
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2017_sd_rates.xlsx"
   },
   "2018": {
    "rates": [
     "62.289049",
     "67.007746"
-   ]
+   ],
+   "schoolRates": [
+    36.603627,
+    40.870263
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2018_sd_rates.xlsx"
   },
   "2019": {
    "rates": [
     "63.269331",
     "67.721751"
-   ]
+   ],
+   "schoolRates": [
+    37.601125,
+    42.555426
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2019_sd_rates.xlsx"
   },
   "2020": {
    "rates": [
     "54.557553",
     "60.938445"
-   ]
+   ],
+   "schoolRates": [
+    32.078719,
+    37.913311
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2020-sd-rates.xlsx"
   },
   "2021": {
    "rates": [
     "52.632969",
     "58.955378"
-   ]
+   ],
+   "schoolRates": [
+    32.080982,
+    37.894042
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2021-sd-rates.xlsx"
   },
   "2022": {
    "rates": [
     "53.769961",
     "60.996990"
-   ]
+   ],
+   "schoolRates": [
+    31.434757,
+    37.981242
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2022-sd-rates.xlsx"
   },
   "2023": {
    "rates": [
     "41.22384",
     "57.2535"
-   ]
+   ],
+   "schoolRates": [
+    24.288696,
+    35.555032
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2023-sd-rates.xlsx"
   },
   "2024": {
    "rates": [
@@ -213,7 +263,12 @@
       "0.622922"
      ]
     ]
-   }
+   },
+   "schoolRates": [
+    24.265276,
+    35.235166
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2024-sd-rates.xlsx"
   },
   "2025": {
    "rates": [
@@ -373,7 +428,12 @@
       "0.624567"
      ]
     ]
-   }
+   },
+   "schoolRates": [
+    24.239603,
+    35.23006
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2025-sd-rates.xlsx"
   }
  },
  "A07": {
@@ -381,61 +441,111 @@
    "rates": [
     "58.111834",
     "63.532016"
-   ]
+   ],
+   "schoolRates": [
+    40.435616,
+    45.023999
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2014_sd_rates.xlsx"
   },
   "2015": {
    "rates": [
     "56.844431",
     "62.363681"
-   ]
+   ],
+   "schoolRates": [
+    39.164778,
+    43.849553
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2015_sd_rates.xlsx"
   },
   "2016": {
    "rates": [
     "59.349051",
     "65.145258"
-   ]
+   ],
+   "schoolRates": [
+    38.980406,
+    43.858602
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2016_sd_rates.xlsx"
   },
   "2017": {
    "rates": [
     "56.493413",
     "64.094785"
-   ]
+   ],
+   "schoolRates": [
+    37.1009,
+    43.2176
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2017_sd_rates.xlsx"
   },
   "2018": {
    "rates": [
     "55.991031",
     "60.944199"
-   ]
+   ],
+   "schoolRates": [
+    36.603627,
+    40.870263
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2018_sd_rates.xlsx"
   },
   "2019": {
    "rates": [
     "56.972534",
     "62.835126"
-   ]
+   ],
+   "schoolRates": [
+    37.601125,
+    42.555426
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2019_sd_rates.xlsx"
   },
   "2020": {
    "rates": [
     "49.132406",
     "56.311437"
-   ]
+   ],
+   "schoolRates": [
+    32.078719,
+    37.913311
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2020-sd-rates.xlsx"
   },
   "2021": {
    "rates": [
     "47.207356",
     "54.380832"
-   ]
+   ],
+   "schoolRates": [
+    32.080982,
+    37.894042
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2021-sd-rates.xlsx"
   },
   "2022": {
    "rates": [
     "52.820657",
     "60.125002"
-   ]
+   ],
+   "schoolRates": [
+    31.434757,
+    37.981242
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2022-sd-rates.xlsx"
   },
   "2023": {
    "rates": [
     "40.623747",
     "55.985837"
-   ]
+   ],
+   "schoolRates": [
+    24.288696,
+    35.555032
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2023-sd-rates.xlsx"
   },
   "2024": {
    "rates": [
@@ -590,7 +700,12 @@
       "0.622922"
      ]
     ]
-   }
+   },
+   "schoolRates": [
+    24.265276,
+    35.235166
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2024-sd-rates.xlsx"
   },
   "2025": {
    "rates": [
@@ -750,7 +865,12 @@
       "0.624567"
      ]
     ]
-   }
+   },
+   "schoolRates": [
+    24.239603,
+    35.23006
+   ],
+   "schoolSource": "https://dam.assets.ohio.gov/raw/upload/tax.ohio.gov/tax_analysis/tax_data_series/abstracts/2025-sd-rates.xlsx"
   }
  }
 }
