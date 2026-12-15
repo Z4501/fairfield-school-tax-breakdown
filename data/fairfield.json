@@ -11,7 +11,8 @@
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "uses": [
     {
@@ -330,5 +331,43 @@
     "For FY2025, Support Services equals Pupil, Instructional Staff, General Administration, School Administration, Fiscal, Business, and Central.",
     "For FY2025, Operation of Non-Instructional Services is classified as Food / Non-Instructional.",
     "The FY2025 verified category total is $127,308,503."
+  ],
+  "generalFund2026": [
+    {
+      "name": "Personnel services",
+      "values": {
+        "2026": 67566561
+      }
+    },
+    {
+      "name": "Employee benefits",
+      "values": {
+        "2026": 24816188
+      }
+    },
+    {
+      "name": "Purchased services",
+      "values": {
+        "2026": 15902085
+      }
+    },
+    {
+      "name": "Supplies and materials",
+      "values": {
+        "2026": 5022563
+      }
+    },
+    {
+      "name": "Capital outlay",
+      "values": {
+        "2026": 520817
+      }
+    },
+    {
+      "name": "Other objects",
+      "values": {
+        "2026": 1341558
+      }
+    }
   ]
 }

@@ -466,3 +466,27 @@ body{
     grid-template-columns: 1fr;
   }
 }
+
+.compare{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:16px;align-items:center;margin:18px 0}
+.compare label,summary{font-weight:700;font-size:14px}
+.compare input,#autoAddress,#paste{box-sizing:border-box;padding:11px;border:1px solid #abc2e0;border-radius:9px;width:100%;font:inherit;background:white;color:#172e4b}
+#autoAddress{flex:1;min-width:160px}
+.compare input{display:block;margin-top:6px}
+.compare output{padding:14px;background:#eef6ff;color:#124b91;border-radius:10px;font-size:14px;line-height:1.5}
+details{margin-top:14px;font-size:14px;line-height:1.55}
+summary,a{color:#165599;cursor:pointer}
+#results>*{display:block;margin:8px 0;overflow-wrap:anywhere}
+#notice,#autoStatus{overflow-wrap:anywhere}
+@media(max-width:740px){.compare{grid-template-columns:1fr}.topbar{position:static;flex-wrap:wrap}.autoFillRow{flex-wrap:wrap}}
+@media(max-width:740px){
+.topbar{padding:12px;gap:10px;display:grid;grid-template-columns:100%}
+.topbar-left h1{font-size:16px}
+.topbar-chips{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.chipCard{min-width:0;padding:6px 9px}
+.chipCard:first-child{grid-column:span 2;display:flex;justify-content:space-between;align-items:center}
+.chipV{font-size:15px}
+.topbar-right,.demoPresetsBtns{flex-wrap:wrap;gap:6px}
+.demoPresetsTitle{display:none}
+.demoPresetsBtns .btn{font-size:12px;padding:8px}
+.page{padding:8px}
+}

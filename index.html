@@ -12,13 +12,13 @@
   <header class="topbar">
     <div class="topbar-left">
       <h1>Fairfield City School District — Where the Money Goes</h1>
-      <div class="muted">School district spending (GAAP — Statement of Activities) · Dollars only</div>
+      <div class="muted">Spending by fiscal year · Property taxes by tax year</div>
     </div>
 
     <!-- TurboTax-style summary strip (ONLY the 3 chips you want) -->
     <div class="topbar-chips" id="topbarChips">
       <div class="chipCard">
-        <div class="chipK">District Spending Total (GAAP)</div>
+        <div class="chipK"><span class="basis">Spending</span></div>
         <div class="chipV" id="chipDistrictSpend">$0.00</div>
       </div>
       <div class="chipCard">
@@ -26,22 +26,22 @@
         <div class="chipV" id="chipCitySchoolsShare">$0.00</div>
       </div>
       <div class="chipCard">
-        <div class="chipK">Total Property Tax</div>
+        <div class="chipK">Tax lines total</div>
         <div class="chipV" id="chipTotalPropertyTax">$0.00</div>
       </div>
     </div>
 
     <div class="topbar-right">
       <div class="inline">
-        <span>Year</span>
-        <select id="yearSelect"></select>
+        <span>Fiscal year</span>
+        <select id="yearSelect" aria-label="Spending fiscal year"></select>
       </div>
 
       <div class="demoPresets" id="demoPresets">
         <div class="demoPresetsTitle">Demo presets</div>
         <div class="demoPresetsBtns">
-          <button class="btn" id="demoHouseBtn" type="button">Autofill Demo: Single-Family (A07)</button>
-          <button class="btn" id="demoAptBtn" type="button">Autofill Demo: Apartment Complex (72 units)</button>
+          <button class="btn" id="demoHouseBtn" type="button">House demo</button>
+          <button class="btn" id="demoAptBtn" type="button">72-unit demo</button>
           <button class="btn danger" id="clearBtn" type="button">Clear</button>
         </div>
       </div>
@@ -54,37 +54,31 @@
       <article class="card">
         <div class="cardHead">
           <div class="chip">PROPERTY TAX DISTRIBUTION</div>
-          <h2>Paste-in Actual Property Taxes</h2>
-          <p class="muted">
-            Copy these from the Butler County Auditor —
-            <b>Tax Summary</b> → <b>Tax Distribution</b> → <b>TAX AMOUNT</b>.
-          </p>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="steps">
-          <div class="stepTitle">Auto-fill from your address (optional)</div>
-          <p class="help">
-            Enter your street address. We’ll look up your Butler County parcel and pull the <b>Tax Distribution</b> numbers automatically.
-            You can still paste/edit everything manually below.
-          </p>
-
-          <div class="autoFillRow">
-            <input id="autoAddress" class="textInput" type="text"
-              placeholder="e.g., 1111 Winton Rd, Fairfield, OH"
-              autocomplete="street-address" />
-            <button class="btn primary" id="autoFillBtn" type="button">Auto-fill Tax Distribution</button>
-            <button class="btn" id="openAuditorBtn" type="button">Open Auditor Search</button>
-          </div>
-
-          <div id="autoStatus" class="autoStatus" aria-live="polite"></div>
-
-          <p class="help small">
-            Tip: spelling matters. If it doesn’t match, try just the street number + base street name.
-          </p>
-        </div>
-      </article>
+          <h2>Find your property tax distribution</h2>
+<p class="muted">Tax year 2025 · Payable in 2026 · Gross amounts before reductions. The fiscal year selector changes the spending breakdown only.</p>
+</div><div class="divider"></div><div class="steps">
+<label class="stepTitle" for="autoAddress">Fairfield city or township address (A07 or A03)</label>
+<p class="help">Enter a number and street name, or a parcel ID. Check the match against the county record. The Ohio address index can miss new or changed parcels.</p>
+<div class="autoFillRow"><input class="textInput" id="autoAddress" placeholder="e.g. 5572 Chesapeake" autocomplete="off">
+<button class="btn primary" id="autoFillBtn" type="button">Find parcel</button>
+<button class="btn" id="openAuditorBtn" type="button">County address search ↗</button></div>
+<div id="autoStatus" class="autoStatus" role="status"></div>
+<div id="results"></div>
+<details id="import"><summary>Import a county table in one paste</summary>
+<p class="help">Open Current Tax Distribution. Select the full page (Ctrl+A), copy it (Ctrl+C), then paste here. Check the parcel and tax year before importing. Only the six matching Fairfield authorities are supported.</p>
+<textarea id="paste" rows="3" aria-label="County tax distribution" placeholder="Paste Current Tax Distribution here"></textarea>
+<button class="btn primary" id="parse" type="button">Fill tax amounts</button><div role="status" id="notice"></div></details>
+</div></article>
+<article class="card"><div class="cardHead">
+<div class="chip">2026 REAPPRAISAL · PAYABLE IN 2027</div>
+<h2>How could the school operating tax change?</h2>
+<p class="muted">Residential illustration using Fairfield’s projected rates. Enter both market values from your notice. Excludes credits, bonds, other levies and special assessments. This estimate does not change the tax lines below.</p>
+<div class="compare"><label>2025 market value<input id="oldVal" inputmode="decimal" placeholder="$200,000"></label><label>2026 market value<input id="newVal" inputmode="decimal" placeholder="$250,000"></label><output id="estimate" aria-live="polite">35% of market value × mills ÷ 1,000<br>22.46 mills in 2025 · 20.00 projected in 2026</output></div>
+<details><summary>District figures and sources</summary>
+<p>General Fund real estate tax revenue was $49,117,278 in FY2026. Fairfield projects $50,856,886 in FY2027. The $1,739,608 difference is the total change. The forecast does not isolate the portion due to revaluation.</p>
+<p>District assessed value was $2,281,301,552 in 2025 and projected at $2,663,816,924 in 2026. This is the tax base, not revenue.</p>
+<a href="https://www.fairfieldcityschools.com/treasurer">Fairfield Treasurer</a> · August FY2027 forecast, pp. 6, 23, 26–27 · <a href="https://auditor.bcohio.gov/">Butler County Auditor</a> · <a href="https://www.fairfield-city.org/DocumentCenter/View/20306/2025_CoF_PAFR#page=9">City tax example</a> · <a href="https://services2.arcgis.com/MlJ0G8iWUyC7jAmu/ArcGIS/rest/services/OhioStatewidePacels_full_view/FeatureServer/0">Ohio parcel index</a></details>
+</div></article>
 
       <div class="layout-row row-equal">
         <!-- Property tax inputs -->
@@ -132,7 +126,7 @@
             </div>
 
             <div class="field">
-              <label for="taxFairfieldCity">Fairfield City /</label>
+              <label for="taxFairfieldCity">Fairfield City or Township /</label>
               <input id="taxFairfieldCity" inputmode="decimal" placeholder="1095.69" />
             </div>
 
@@ -154,7 +148,7 @@
 
           <div class="totalsRow">
             <div class="totalCard">
-              <div class="totalLabel">Total Property Tax (calculated)</div>
+              <div class="totalLabel">Tax lines total (calculated)</div>
               <div class="totalVal" id="totalPropertyTax">$0.00</div>
             </div>
 
@@ -217,9 +211,9 @@
         <article class="card">
           <div class="cardHead">
             <div class="chip">SCHOOLS</div>
-            <h2>School spending categories (district-wide)</h2>
+            <h2>School spending by category</h2>
             <p class="muted">
-              District totals come from audited financials (GAAP). “Your Share” is proportional to the Fairfield CSD tax line you entered above.
+              <span id="scope"></span> “Your Share” is proportional to the Fairfield CSD tax line you entered above.
             </p>
           </div>
 
@@ -227,7 +221,7 @@
 
           <div class="schoolsTop">
             <div class="schoolsStat">
-              <div class="schoolsStatLabel">District Spending Total (GAAP)</div>
+              <div class="schoolsStatLabel"><span class="basis">Spending</span></div>
               <div class="schoolsStatVal" id="districtSpendingTotal">$0.00</div>
             </div>
             <div class="schoolsStat">
@@ -240,7 +234,7 @@
             <thead>
               <tr>
                 <th>Category</th>
-                <th class="num">District Total</th>
+                <th class="num">Spending</th>
                 <th class="num">Your Share</th>
               </tr>
             </thead>
@@ -273,14 +267,14 @@
           <div class="refList" id="refList"></div>
         </article>
       </section>
-    
 
-      <!-- PROPOSED TAX (moved to bottom) -->
+
+      <!-- SCENARIO (moved to bottom) -->
       <article class="card">
         <div class="cardHead">
-          <div class="chip">PROPOSED TAX</div>
-          <h2>Proposed 1.25% Earned Income Tax (EIT)</h2>
-          <p class="muted">Not law yet. Quick estimate only. Not included in the allocations above. This is a calculator only.</p>
+          <div class="chip">SCENARIO</div>
+          <h2>Illustrative 1.25% Earned Income Tax (EIT)</h2>
+          <p class="muted">Hypothetical only. Quick estimate only. Not included in the allocations above. This is a calculator only.</p>
         </div>
 
         <div class="divider"></div>
@@ -312,7 +306,6 @@
 </section>
   </main>
 
-  <script src="./app.js"></script>
+  <script src="./app.js?v=20261214"></script>
 </body>
 </html>
-

@@ -31,9 +31,6 @@
   const openAuditorBtn = $("openAuditorBtn");
   const autoStatus = $("autoStatus");
 
-  // Your PHP API endpoint on HostGator
-  const BUTLER_API_URL = "https://tri-star-automotive.com/api/butler-tax.php";
-
   function setAutoStatus(msg, kind) {
     if (!autoStatus) return;
     autoStatus.textContent = msg || "";
@@ -41,80 +38,95 @@
     if (kind) autoStatus.classList.add(kind);
   }
 
-  function applyMoneyToInput(id, amountStr) {
-    const el = inputs[id];
-    if (!el) return;
-    // amountStr like "$1,626.45" -> "1626.45"
-    const cleaned = String(amountStr || "").replace(/[^0-9.\-]/g, "");
-    el.value = cleaned;
+  let index, serial=0;
+  const countyURL="https://propertysearch.bcohio.gov/";
+  const parcelURL=pin=>countyURL+"datalets/datalet.aspx?mode=rate_distribution&UseSearch=no&pin="+pin+"&jur=000&taxyr=2025";
+  const norm=s=>s.toUpperCase().replace(/[^A-Z0-9]+/g," ").trim();
+  function resetSearch(){
+    serial++;
+    $("results").replaceChildren();
+    $("paste").value=$("notice").textContent="";
+    $("import").open=false;
+    setAutoStatus("");
   }
-
-  async function autoFillFromAddress() {
-    if (!autoAddress || !autoFillBtn) return;
-    const addr = (autoAddress.value || "").trim();
-    if (!addr) {
-      setAutoStatus("Enter an address first.", "bad");
-      return;
+  function importTable(text){
+    const s=text.toUpperCase().replace(/[$,]/g,"").replace(/\s+/g," ").split("TOTAL TAXES").pop();
+    const parts=s.split(/SUB\s*TOTAL\s*:\s*/);
+    if(parts.length!==7)throw Error("Copy the entire Current Tax Distribution page with all six Fairfield subtotals.");
+    const fields=["taxButlerCounty","taxFairfieldCsd","taxFairfieldCity","taxButlerJvsd","taxMetroParks","taxLibrary"];
+    const names=[/BUTLER COUNTY (SENIOR|MENTAL|GENERAL|DEVELOPMENTAL|CHILDREN)/,/FAIRFIELD CSD/,/FAIRFIELD (CITY|TWP|TOWNSHIP)/,/BUTLER COUNTY JVSD/,/METRO PARKS/,/LANE PUBLIC LIBRARY/];
+    const amounts={};
+    for(let i=0;i<6;i++){
+      const j=names.findIndex(re=>re.test(parts[i]));
+      const match=parts[i+1].match(/^[\d.]+\s+[\d.]+\s+(\d+(?:\.\d+)?|\.\d+)(?=\s|$)/);
+      if(j<0||!match||fields[j] in amounts)throw Error("Unexpected authority or subtotal. Check the parcel or enter amounts manually.");
+      amounts[fields[j]]=Number(match[1]);
     }
-
-    autoFillBtn.disabled = true;
-    setAutoStatus("Looking up parcel + pulling tax distribution…", "");
-
-    try {
-      const url = `${BUTLER_API_URL}?address=${encodeURIComponent(addr)}`;
-      const res = await fetch(url, { method: "GET" });
-      const data = await res.json().catch(() => null);
-
-      if (!res.ok || !data || data.ok !== true) {
-        const msg = (data && data.error) ? data.error : `HTTP ${res.status}`;
-        throw new Error(msg);
+    const total=Number(parts[6].match(/TOTAL\s*:\s*[\d.]+\s+[\d.]+\s+([\d.]+)/)?.[1]);
+    if(!Number.isFinite(total)||Math.abs(Object.values(amounts).reduce((a,b)=>a+b,0)-total)>.011)throw Error("The county total does not reconcile. Please check the table.");
+    const county={countyGeneralFund:"GENERAL FUND",countyDd:"DEVELOPMENTAL DISABILITIES",countyMentalHealth:"MENTAL HEALTH",countyChildren:"CHILDREN SERVICES",countySenior:"SENIOR CITIZENS"};
+    for(const [id,name] of Object.entries(county)){
+      const matches=s.matchAll(new RegExp("BUTLER COUNTY "+name+" (?:[12][0-9]{3} )?[\\d.]+ [\\d.]+ ([\\d.]+)","g"));
+      amounts[id]=[...matches].reduce((n,m)=>n+Number(m[1]),0);
+    }
+    const ok=Math.abs(Object.keys(county).reduce((n,k)=>n+amounts[k],0)-amounts.taxButlerCounty)<.011;
+    if(!ok)for(const k of Object.keys(county))delete amounts[k];
+    amounts.countyTotalOptional=amounts.taxButlerCounty;
+    for(const [id,input] of Object.entries(inputs))if(id!=="annualIncome"&&input)input.value=id in amounts?amounts[id].toFixed(2):"";
+    perUnitToggle.checked=false;unitCount.value="";
+    onAnyChange();
+    return "Imported "+money(total)+" gross, including "+money(amounts.taxFairfieldCsd)+" for Fairfield CSD."+(ok?"":" Enter county detail separately.");
+  }
+  async function showParcel(pin,address){
+    const n=++serial;
+    for(const [key,input] of Object.entries(inputs))if(input&&key!=="annualIncome")input.value="";
+    $("notice").textContent=$("paste").value="";
+    onAnyChange();
+    const a=document.createElement("a");
+    a.href=parcelURL(pin);a.target="_blank";a.rel="noopener";
+    a.textContent="Open county distribution ↗  "+address+" · "+pin;
+    $("results").replaceChildren(a);
+    $("import").open=true;
+    setAutoStatus("Parcel found. Open the county link and paste the table below.");
+    const local=["127.0.0.1","localhost"].includes(location.hostname);
+    try{
+      setAutoStatus("Retrieving the county distribution…");
+      const r=await fetch(local?"/county/"+pin:"https://tri-star-automotive.com/api/butler-tax.php?pin="+pin,{signal:AbortSignal.timeout(15000)});
+      if(!r.ok)throw Error();
+      let body;
+      if(local)body=await r.text();
+      else{
+        const result=await r.json();
+        if(!result.ok||result.picked?.PIN!==pin||result.taxes?.taxYear!==2025)throw Error();
+        body=result.table;
       }
-
-      // Fill Tax Distribution inputs
-      const dist = data?.taxes?.distribution || [];
-      const map = new Map(dist.map(r => [String(r.authority || "").trim().toLowerCase(), r.amount]));
-
-      const getAmt = (...keys) => {
-        for (const k of keys) {
-          const v = map.get(String(k).toLowerCase());
-          if (v) return v;
-        }
-        return "";
-      };
-
-      applyMoneyToInput("taxButlerCounty", getAmt("Butler County"));
-      applyMoneyToInput("taxFairfieldCsd", getAmt("Fairfield Csd", "Fairfield CSD"));
-      applyMoneyToInput("taxFairfieldCity", getAmt("Fairfield City"));
-      applyMoneyToInput("taxButlerJvsd", getAmt("Butler County Jvsd", "Butler County JVSD"));
-      applyMoneyToInput("taxMetroParks", getAmt("Metro Parks Of Butler County", "Metro Parks of Butler County"));
-      applyMoneyToInput("taxLibrary", getAmt("Lane Public Library District"));
-      // Total Tax is computed by the form; we don't need to set it.
-
-      // Fill County Portion Only inputs (if present)
-      const county = data?.taxes?.countyPortionOnly || [];
-      const cmap = new Map(county.map(r => [String(r.authority || "").trim().toLowerCase(), r.amount]));
-
-      const cGet = (key) => cmap.get(String(key).toLowerCase()) || "";
-
-      applyMoneyToInput("countyGeneralFund", cGet("General Fund"));
-      applyMoneyToInput("countyDd", cGet("Developmental Disabilities"));
-      applyMoneyToInput("countyMentalHealth", cGet("Mental Health"));
-      applyMoneyToInput("countyChildren", cGet("Children Services"));
-      applyMoneyToInput("countySenior", cGet("Senior Citizens"));
-      // Optional total field
-      if (inputs.countyTotal) applyMoneyToInput("countyTotal", cGet("County Total Tax"));
-
-      onAnyChange();
-      const pin = data?.picked?.PIN ? ` (PIN ${data.picked.PIN})` : "";
-      setAutoStatus(`Auto-fill complete${pin}. You can edit any box below.`, "ok");
-    } catch (err) {
-      setAutoStatus(`Auto-fill failed: ${err.message || err}`, "bad");
-      console.error(err);
-    } finally {
-      autoFillBtn.disabled = false;
-    }
+      if(n!==serial)return;
+      setAutoStatus(importTable(body),"ok");$("import").open=false;
+    }catch{if(n===serial)setAutoStatus("Open the county link and paste the table below.");}
   }
-
+  async function autoFillFromAddress(){
+    resetSearch();
+    const n=serial,q=norm(autoAddress.value.split(",")[0]);
+    if(/^A0[37]\d{11}$/.test(q))return showParcel(q,"Parcel");
+    if(!/^\d+ [A-Z0-9]/.test(q))return setAutoStatus("Enter a street number and name, or an A07 or A03 parcel ID.","bad");
+    try{
+      setAutoStatus("Searching Fairfield addresses…");
+      if(!index)index=await (await fetch("./data/address_index.json?v=20261214")).json();
+      if(n!==serial)return;
+      const matches=Object.entries(index).filter(([,a])=>norm(a).startsWith(q));
+      if(matches.length===1)return showParcel(...matches[0]);
+      setAutoStatus(matches.length?"Choose a parcel below. Refine the street name if needed.":"No local match. Try the number and street name only, or use County address search.");
+      for(const [id,addr] of matches.slice(0,15)){
+        const b=document.createElement("button");b.className="btn";b.textContent=addr+" · "+id;
+        b.onclick=()=>showParcel(id,addr);$("results").append(b);
+      }
+    }catch{setAutoStatus("Address index unavailable. Use County address search or a parcel ID.","bad");}
+  }
+  function estimate(){
+    const a=toNumber($("oldVal").value),b=toNumber($("newVal").value);
+    const old=a*.35*22.46/1000,cur=b*.35*20/1000;
+    $("estimate").textContent=a>0&&b>0?"2025 "+money(old)+" · 2026 projected "+money(cur)+" · Change "+money(cur-old)+" ("+((cur/old-1)*100).toFixed(2)+"%)":"35% of market value × mills ÷ 1,000 · 22.46 mills in 2025 · 20.00 projected in 2026";
+  }
   const inputs = {
     taxButlerCounty: $("taxButlerCounty"),
     taxFairfieldCsd: $("taxFairfieldCsd"),
@@ -210,7 +222,7 @@
     const lines = [
       { id: "butler", label: "Butler County /", el: inputs.taxButlerCounty, desc: "Countywide services (courts/jail, sheriff functions, some roads & infrastructure, human services/public health, admin)." },
       { id: "csd", label: "Fairfield CSD /", el: inputs.taxFairfieldCsd, desc: "School district tax line. This drives “Your City Schools Share.”" },
-      { id: "city", label: "Fairfield City /", el: inputs.taxFairfieldCity, desc: "City services can include streets/roads, police, fire, EMS/911, parks, admin (structure varies)." },
+      { id: "city", label: "Fairfield City or Township /", el: inputs.taxFairfieldCity, desc: "Local services can include streets/roads, police, fire, EMS/911, parks, admin (structure varies)." },
       { id: "jvsd", label: "Butler County JVSD /", el: inputs.taxButlerJvsd, desc: "Joint vocational school district (career/tech education)." },
       { id: "parks", label: "Metro Parks of Butler County /", el: inputs.taxMetroParks, desc: "MetroParks levy and operations (parks, trails, conservation)." },
       { id: "library", label: "Lane Public Library District /", el: inputs.taxLibrary, desc: "Public library levy and operations." },
@@ -308,7 +320,10 @@
 
     const f = getPerUnitFactor();
     const yearKey = String(selectedYear);
-    const uses = Array.isArray(DATA.uses) ? DATA.uses : [];
+    const current=selectedYear===2026;
+    const uses=current?DATA.generalFund2026:DATA.uses;
+    document.querySelectorAll(".basis").forEach(el=>el.textContent=current?"FY2026 General Fund":"FY"+selectedYear+" district GAAP");
+    $("scope").textContent=current?"FY2026 actual General Fund expenditures (forecast line 4.500). Excludes transfers and advances. Earlier years use districtwide GAAP and are not directly comparable.":"Districtwide GAAP expenses.";
 
     const csdLineParcel = toNumber(inputs.taxFairfieldCsd.value);
     const csdLine = csdLineParcel * f;
@@ -377,6 +392,7 @@
   }
 
   function clearAll() {
+    resetSearch();autoAddress.value=$("oldVal").value=$("newVal").value="";estimate();
     Object.values(inputs).forEach((el) => {
       if (!el) return;
       el.value = "";
@@ -388,6 +404,7 @@
   }
 
   function fillExample(which) {
+    resetSearch();autoAddress.value="";setAutoStatus("Example amounts only. These are not a current bill.");
     if (which === "apt72") {
       // Timber Hollow Apartments (parcel totals) — enable per-unit mode with 72 units
       inputs.taxButlerCounty.value = "12354.10";
@@ -431,6 +448,10 @@
   }
 
   function wireEvents() {
+    autoAddress.oninput=resetSearch;
+    autoAddress.onkeydown=e=>{if(e.key==="Enter")autoFillFromAddress();};
+    $("parse").onclick=()=>{serial++;setAutoStatus("");try{$("notice").textContent=importTable($("paste").value);}catch(e){$("notice").textContent=e.message;}};
+    $("oldVal").oninput=$("newVal").oninput=estimate;
     yearSelect.addEventListener("change", () => {
       selectedYear = Number(yearSelect.value);
       onAnyChange();
@@ -438,11 +459,11 @@
 
     Object.values(inputs).forEach((el) => {
       if (!el) return;
-      el.addEventListener("input", onAnyChange);
+      el.addEventListener("input", ()=>{serial++;setAutoStatus("Manual entry");onAnyChange();});
     });
 
     $("openAuditorBtn")?.addEventListener("click", () => {
-      window.open("https://auditor.bcohio.gov/", "_blank");
+      window.open(countyURL+"search/CommonSearch.aspx?mode=ADDRESS", "_blank","noopener");
     });
 
     autoFillBtn?.addEventListener("click", autoFillFromAddress);
