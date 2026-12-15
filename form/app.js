@@ -78,6 +78,7 @@
     return "Imported "+money(total)+" gross, including "+money(amounts.taxFairfieldCsd)+" for Fairfield CSD."+(ok?"":" Enter county detail separately.");
   }
   async function showParcel(pin,address){
+    bills.clear();
     const n=++serial;
     for(const [key,input] of Object.entries(inputs))if(input&&key!=="annualIncome")input.value="";
     $("notice").textContent=$("paste").value="";
@@ -383,15 +384,43 @@
     });
   }
 
+  const bills = new Map();
+  const billFields = Object.keys(inputs).filter(k=>k!=="annualIncome");
+  function changePeriod(){
+    serial++;
+    bills.set(selectedYear,Object.fromEntries(billFields.map(k=>[k,inputs[k].value])));
+    selectedYear=Number(yearSelect.value);
+    const saved=bills.get(selectedYear);
+    for(const k of billFields)inputs[k].value=saved?.[k]??"";
+    onAnyChange();
+  }
   function onAnyChange() {
+    const current=selectedYear===2026;
+    document.querySelectorAll(".payYear").forEach(el=>el.textContent=selectedYear);
+    $("lookupPanel").hidden=!current;
+    $("taxPeriod").textContent="School FY"+selectedYear+" paired with tax year "+(selectedYear-1)+" (payable in "+selectedYear+"). Fiscal and calendar years differ. "+(current?"County lookup shows gross amounts before reductions.":"The county lookup only provides current amounts. Enter the historical amounts from your "+selectedYear+" bill below. Entries stay in this tab until you clear, reload or select a new parcel.");
+    for(const k of billFields)inputs[k].placeholder=current?"Enter amount":"Pay "+selectedYear;
+
     renderPerUnitStatus();
     renderTotals();
     renderEit();
     renderBreakdown();
     renderSchools();
+    if(!inputs.taxFairfieldCsd.value.trim()){
+      out.chipCitySchoolsShare.textContent=out.csdShareTotal.textContent="No entry";
+      out.schoolsTbody.querySelectorAll("tr td:last-child").forEach(td=>td.textContent="—");
+    }
+    if(!getTaxLines().lines.some(x=>x.el.value.trim())){
+      out.totalPropertyTax.textContent=out.chipTotalPropertyTax.textContent=$("refLinesTotal").textContent="No entry";
+      out.refList.replaceChildren();
+    }
+    if(!getCountyItems().items.some(x=>x.el.value.trim())){
+      out.countyPortionTotal.textContent=$("refCountyItemsTotal").textContent="No entry";
+    }
   }
 
   function clearAll() {
+    bills.clear();
     resetSearch();autoAddress.value=$("oldVal").value=$("newVal").value="";estimate();
     Object.values(inputs).forEach((el) => {
       if (!el) return;
@@ -404,6 +433,7 @@
   }
 
   function fillExample(which) {
+    clearAll();
     resetSearch();autoAddress.value="";setAutoStatus("Example amounts only. These are not a current bill.");
     if (which === "apt72") {
       // Timber Hollow Apartments (parcel totals) — enable per-unit mode with 72 units
@@ -450,11 +480,10 @@
   function wireEvents() {
     autoAddress.oninput=resetSearch;
     autoAddress.onkeydown=e=>{if(e.key==="Enter")autoFillFromAddress();};
-    $("parse").onclick=()=>{serial++;setAutoStatus("");try{$("notice").textContent=importTable($("paste").value);}catch(e){$("notice").textContent=e.message;}};
+    $("parse").onclick=()=>{serial++;setAutoStatus("");try{$("notice").textContent=importTable($("paste").value);bills.clear();}catch(e){$("notice").textContent=e.message;}};
     $("oldVal").oninput=$("newVal").oninput=estimate;
     yearSelect.addEventListener("change", () => {
-      selectedYear = Number(yearSelect.value);
-      onAnyChange();
+      changePeriod();
     });
 
     Object.values(inputs).forEach((el) => {

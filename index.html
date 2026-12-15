@@ -22,7 +22,7 @@
         <div class="chipV" id="chipDistrictSpend">$0.00</div>
       </div>
       <div class="chipCard">
-        <div class="chipK">Your City Schools Share</div>
+        <div class="chipK">FCSD share · Pay <span class="payYear"></span></div>
         <div class="chipV" id="chipCitySchoolsShare">$0.00</div>
       </div>
       <div class="chipCard">
@@ -33,7 +33,7 @@
 
     <div class="topbar-right">
       <div class="inline">
-        <span>Fiscal year</span>
+        <span>Year</span>
         <select id="yearSelect" aria-label="Spending fiscal year"></select>
       </div>
 
@@ -55,8 +55,8 @@
         <div class="cardHead">
           <div class="chip">PROPERTY TAX DISTRIBUTION</div>
           <h2>Find your property tax distribution</h2>
-<p class="muted">Tax year 2025 · Payable in 2026 · Gross amounts before reductions. The fiscal year selector changes the spending breakdown only.</p>
-</div><div class="divider"></div><div class="steps">
+<p class="muted"><span id="taxPeriod"></span></p>
+</div><div class="divider"></div><div class="steps" id="lookupPanel">
 <label class="stepTitle" for="autoAddress">Fairfield city or township address (A07 or A03)</label>
 <p class="help">Enter a number and street name, or a parcel ID. Check the match against the county record. The Ohio address index can miss new or changed parcels.</p>
 <div class="autoFillRow"><input class="textInput" id="autoAddress" placeholder="e.g. 5572 Chesapeake" autocomplete="off">
@@ -85,7 +85,7 @@
         <article class="card card-compact">
           <div class="cardHead">
             <div class="chip">PROPERTY TAX INPUTS</div>
-            <h2>Property tax lines (paste amounts)</h2>
+            <h2>Tax lines · Pay <span class="payYear"></span></h2>
             <p class="muted">These are the exact tax lines you see in the Auditor’s <b>Tax Distribution</b> table. <b> Enabling per-unit mode does not change any values you enter. It only divides the totals to show an estimated per-unit share, which appears only in the two tables below and in the summary totals at the top.</b></p>
           </div>
           <div class="divider"></div>
@@ -225,7 +225,7 @@
               <div class="schoolsStatVal" id="districtSpendingTotal">$0.00</div>
             </div>
             <div class="schoolsStat">
-              <div class="schoolsStatLabel">Your City Schools Share</div>
+              <div class="schoolsStatLabel">FCSD share · Pay <span class="payYear"></span></div>
               <div class="schoolsStatVal" id="csdShareTotal">$0.00</div>
             </div>
           </div>
@@ -306,6 +306,6 @@
 </section>
   </main>
 
-  <script src="./app.js?v=20261214"></script>
+  <script src="./app.js?v=20261215"></script>
 </body>
 </html>
