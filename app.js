@@ -46,10 +46,29 @@ function render(d,pin,rates){
  }
  if(h[2026]&&h[2025])html+='<section><h2>2026 reappraisal · payable in 2027</h2>Appraised value changed from '+money(h[2025].market)+' to '+money(h[2026].market)+'. <em>'+change(h[2026].market,h[2025].market)+'</em><p>The change in value alone cannot tell you your next tax bill.</p></section>'
  annual[2025]=total
+ const years=valid?Object.keys(annual).reverse():['2025']
+ html='<section><label for="pay"><strong>Property tax payment year</strong> </label><select id="pay">'+years.map(y=>'<option value="'+y+'">'+(+y+1)+'</option>').join('')+'</select><div id="past"></div></section><div id="current">'+html+'</div>'
  if(valid)html+='<section><h2>Year-by-year property taxes</h2><p>Payment year uses the prior year’s county assessment. Earlier totals are estimates using the current property class and district. Older schedules combine all recipients.</p>'+table(['Pay year','Assessed','Gross tax','Change'],Object.keys(annual).reverse().map(y=>[+y+1,money(h[y].assessed),money(annual[y]),change(annual[y],annual[y-1])]))+'</section>'
  else html+='<p>Only the current county distribution could be verified for this parcel.</p>'
  if(Object.keys(h).length)html+='<details><summary>Appraised value history</summary>'+table(['Tax year','Market value','Change'],Object.keys(h).reverse().map(y=>[y,money(h[y].market),change(h[y].market,h[y-1]?.market)]))+'</details>'
  $('report').innerHTML=html+'<p><a href="https://propertysearch.bcohio.gov/datalets/datalet.aspx?mode=rate_distribution&UseSearch=no&pin='+pin+'&jur=000">Review county distribution</a></p>'
+ function updateYear(){
+  const y=Number($('pay').value), pay=y+1
+  $('current').hidden=y!==2025
+  $('past').innerHTML=''
+  if(y!==2025){
+   let view='<p>Estimated '+pay+' taxes before credits using the '+y+' assessment of '+money(h[y].assessed)+'. Changes compare with the previous payment year.</p>'+card('All property taxes',annual[y],annual[y-1])
+   if(parts[y]){
+    const list=Object.entries(parts[y]).map(([id,items])=>[names[id],sum(items.map(x=>x[1]))]).sort((a,b)=>b[1]-a[1])
+    view+='<h2>Estimated distribution</h2>'+table(['Recipient','Amount','Share'],list.map(([name,v])=>[name,money(v),(100*v/annual[y]).toFixed(2)+'%']))
+   }else view+='<p>The county schedule combines all recipients for this year. We cannot verify a separate school amount from it.</p>'
+   $('past').innerHTML=view
+  }
+  if($('fy').onchange){$('fy').value=pay;$('fy').onchange()}
+ }
+ $('pay').onchange=updateYear
+ updateYear()
+
 }
 let sequence=0,index
 const norm=s=>s.toUpperCase().split(',')[0].replace(/[^A-Z0-9]+/g,' ').trim().replace(/ STREET$/,' ST').replace(/ COURT$/,' CT').replace(/ DRIVE$/,' DR').replace(/ ROAD$/,' RD')
@@ -88,7 +107,8 @@ data('fairfield').then(d=>{
  for(const y of d.years.reverse())fy.add(new Option('FY '+y,y))
  fy.onchange=()=>{
  const y=+fy.value,items=y===2026?d.generalFund2026:d.uses,total=sum(items.map(x=>x.values[y]))
- $('budget').innerHTML='<p>'+(y===2026?'General fund only. Scope differs from earlier years.':'District-wide GAAP expenses.')+'</p><b>'+money(total)+'</b>'+table(['Category','Spending','Share'],items.map(x=>[x.name,money(x.values[y]),(x.values[y]*100/total).toFixed(1)+'%']))
+ $('budget').innerHTML='<p>'+(y===2026?'FY2026 general fund actuals from the district’s August FY2027 forecast. The district groups these costs by expense type, such as salaries and benefits. Earlier years use district-wide expenses by function, such as instruction. The change in report and scope means these totals cannot measure a spending increase or decrease across 2025 and 2026.':'District-wide GAAP expenses by function. FY2026 uses a separate general fund report with different categories.')+'</p><b>'+money(total)+'</b>'+table(['Category','Spending','Share'],items.map(x=>[x.name,money(x.values[y]),(x.values[y]*100/total).toFixed(1)+'%']))
  }
+ if($('pay'))fy.value=Number($('pay').value)+1
  fy.onchange()
 }).catch(()=>$('budget').textContent='District data unavailable.')
